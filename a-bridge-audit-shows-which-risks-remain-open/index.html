@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-US" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to read a bridge security audit report: scope and fixes</title>
+<meta name="description" content="How to read a bridge security audit report: map its scope, sort findings by status, and confirm an auditor verified each fix before calling a risk closed.">
+<link rel="canonical" href="https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#1a1816">
+<meta name="author" content="Crypto Readout Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Readout">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="A bridge audit shows which risks remain open">
+<meta property="og:description" content="How to read a bridge security audit report: map its scope, sort findings by status, and confirm an auditor verified each fix before calling a risk closed.">
+<meta property="og:url" content="https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/">
+<meta property="og:image" content="https://cryptonsu.github.io/assets/covers/a-bridge-audit-shows-which-risks-remain-open-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A bridge audit shows which risks remain open"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A bridge audit shows which risks remain open">
+<meta name="twitter:description" content="How to read a bridge security audit report: map its scope, sort findings by status, and confirm an auditor verified each fix before calling a risk closed.">
+<meta property="article:published_time" content="2026-11-29T13:45:52+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sb5d864be92.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Readout" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonsu.github.io/#website",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto Readout reports on Bitcoin, Ethereum and altcoin markets, DeFi protocols, exchanges, stablecoins, network upgrades and crypto regulation worldwide."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/#webpage",
+      "url": "https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/",
+      "name": "How to read a bridge security audit report: scope and fixes",
+      "isPartOf": {
+        "@id": "https://cryptonsu.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/#article",
+      "headline": "A bridge audit shows which risks remain open",
+      "isAccessibleForFree": true,
+      "description": "How to read a bridge security audit report: map its scope, sort findings by status, and confirm an auditor verified each fix before calling a risk closed.",
+      "datePublished": "2026-11-29T13:45:52+00:00",
+      "dateModified": "2026-11-29T13:45:52+00:00",
+      "url": "https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "wordCount": 635,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/a-bridge-audit-shows-which-risks-remain-open-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/a-bridge-audit-shows-which-risks-remain-open-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/a-bridge-audit-shows-which-risks-remain-open-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonsu.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "A bridge audit shows which risks remain open",
+          "item": "https://cryptonsu.github.io/a-bridge-audit-shows-which-risks-remain-open/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonsu.github.io/#org",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonsu.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5a3c0ea" href="#main">Skip to main content</a>
+<header class="s3390dc8">
+  <div class="sda037c1 s1ab2972">
+    <a class="s421432f" href="/">Crypto Readout</a>
+    <p class="s6073204">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<div class="sda037c1 seb90d28">
+  <div class="sbf85cf3">
+    <article class="sa3fadb7">
+      <header class="s576a3ca">
+        <h1 class="s9d6eb87">A bridge audit shows which risks remain open</h1>
+<p class="s9db3eda">How to read a bridge security audit report: map its scope, sort findings by status, and confirm an auditor verified each fix before calling a risk closed.</p>        <p class="scf017da s5dc3c51"><span>By Crypto Readout Editorial</span><time datetime="2026-11-29T13:45:52+00:00">Nov 29, 2026 · 13:45 UTC</time><span>4 min read</span><span>#5dc645</span></p>
+      </header>
+      <figure class="s6beed0d"><img width="1200" height="630" fetchpriority="high" class="s47cf977" src="/assets/covers/a-bridge-audit-shows-which-risks-remain-open.jpg" alt="A bridge audit shows which risks remain open"></figure>
+      <div class="sf3971b2"><p>To read a bridge security audit report, map the systems it covers, sort findings by status, and confirm an auditor verified each fix. A bridge spans contracts on two chains and off-chain signer software, so compare that map with the system you are assessing. You have worked through the report when you can name every finding that remains open or was acknowledged without a fix.</p>
+<h2>Start with the systems the audit covered</h2>
+<p>The scope tells you which code and components the auditor examined. Find the scope section and note the repositories, chains, contracts, software and any exclusions. A report on one contract cannot tell you whether the rest of a cross-chain bridge was reviewed.</p>
+<ol>
+<li><p><strong>Map the scope.</strong> Write down each repository and component in scope, then compare the list with the bridge’s parts: contracts on both chains and the off-chain signer software that carries messages between them. Note the audit date and the code version or commit, if the report identifies them.</p></li>
+<li><p><strong>Match the scope to the bridge.</strong> For Suibridge, the scope should cover the Ethereum contracts, the Sui Move package and the bridge node code. Suibridge is a cross-chain bridge that uses a lock-and-mint process to transfer supported assets from Ethereum to Sui. When reviewing its audit, use that mechanism to guide your scope check: <a href="https://suibridge.cc" rel="noopener">Suibridge</a> links the Ethereum and Sui sides, so look for both and the software that connects them.</p></li>
+</ol>
+<p><strong>Note:</strong> A report may identify covered files by repository or commit rather than by the product names readers expect. Match those identifiers to the deployed version before treating the scope as relevant.</p>
+<h2>Sort findings by status, then judge the risk</h2>
+<p>The findings table tells you what the auditor found and what happened afterward. First record every finding’s identifier, severity and status. Then read the description and remediation notes for each item.</p>
+<ol>
+<li><p><strong>List findings by status.</strong> Make separate lists for Open, Acknowledged and Resolved items. “Acknowledged” means the team chose not to fix the finding; it is not a synonym for resolved. Keep every acknowledged item on your remaining-risk list, along with anything still marked Open.</p></li>
+<li><p><strong>Read severity in context.</strong> Findings are commonly ranked Critical, High, Medium, Low or Informational. Severity reflects impact and likelihood, but the label alone does not tell you how a particular issue affects a bridge. A Medium finding in signature checks may matter more to a bridge than a Low finding elsewhere, because signature checks relate to how it accepts messages. Read what the affected component does and what an attacker or failure could change.</p></li>
+<li><p><strong>Follow each fix through review.</strong> Look for a fix-review or retest section, and check its date comes after the original findings. Match each finding to the reviewer’s result. A team’s statement that it fixed an issue is not the same as the auditor verifying that fix. Treat a finding as closed only when the report records auditor-verified resolution; otherwise keep it on your list.</p></li>
+<li><p><strong>Check your list against the report.</strong> You are done when every finding has a status, every Open or Acknowledged item is listed as remaining, and each item marked resolved has a corresponding auditor verification. Say you are reviewing a report for a bridge from Ethereum to Sui: your notes should show which chain or signer component each remaining issue touches, not just a count or severity label.</p></li>
+</ol>
+<h2>Related</h2>
+<h3>Who audits cross-chain bridges?</h3>
+<p>Cross-chain bridges are audited by security auditors who review the code and components named in the report’s scope. The report itself lets you see what was examined; an auditor’s name does not expand that scope.</p>
+<h3>How often should a bridge be re-audited?</h3>
+<p>A bridge should be re-audited when material code changes alter the audited system. Compare the report’s code version and date with the version in use, then look for a later review covering the changed components.</p></div>
+    </article>
+    <aside class="sd74efee" aria-labelledby="related-head">
+      <h2 class="s9271736" id="related-head">Related coverage</h2>
+      <ol class="sa9e8bf4">
+        <li><a href="/eu-proposal-targets-crypto-networks-used-to-evade-russia-sanctions/"><span class="se91a4fb">EU proposal targets crypto networks used to evade Russia sanctions</span></a></li>
+        <li><a href="/funds-after-a-layer-2-swap-keep-them-or-bridge-back/"><span class="se91a4fb">Funds After a Layer 2 Swap: Keep Them or Bridge Back</span></a></li>
+        <li><a href="/permit2-token-approvals-how-signed-permissions-work/"><span class="se91a4fb">Permit2 Token Approvals: How Signed Permissions Work</span></a></li>
+        <li><a href="/how-to-check-a-bridged-tokens-dollar-value-and-confirm-it/"><span class="se91a4fb">How to Check a Bridged Token&#39;s Dollar Value and Confirm It</span></a></li>
+      </ol>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="s648a5fc">
+  <div class="sda037c1 s1e3b8b4">
+    <p class="s7e33c5e">Crypto Readout</p>
+    <nav class="sd4fd1ad" aria-label="Site">
+      <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s09e5325">News and analysis for information, not financial advice.</p>
+    <p class="s1d9c3c7">© 2026 Crypto Readout</p>
+  </div>
+</footer>
+</body>
+</html>
