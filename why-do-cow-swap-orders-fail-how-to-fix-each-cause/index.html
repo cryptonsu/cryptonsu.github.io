@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-US" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why do CoW Swap orders fail? Causes and fixes</title>
+<meta name="description" content="Why do cowswap orders fail? Learn how to read the recorded order state, identify common causes and choose the right recovery.">
+<link rel="canonical" href="https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#1a1816">
+<meta name="author" content="Crypto Readout Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Readout">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Why do CoW Swap orders fail? How to fix each cause">
+<meta property="og:description" content="Why do cowswap orders fail? Learn how to read the recorded order state, identify common causes and choose the right recovery.">
+<meta property="og:url" content="https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/">
+<meta property="og:image" content="https://cryptonsu.github.io/assets/covers/why-do-cow-swap-orders-fail-how-to-fix-each-cause-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why do CoW Swap orders fail? How to fix each cause"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why do CoW Swap orders fail? How to fix each cause">
+<meta name="twitter:description" content="Why do cowswap orders fail? Learn how to read the recorded order state, identify common causes and choose the right recovery.">
+<meta property="article:published_time" content="2026-12-09T12:33:39+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sb5d864be92.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Readout" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonsu.github.io/#website",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto Readout reports on Bitcoin, Ethereum and altcoin markets, DeFi protocols, exchanges, stablecoins, network upgrades and crypto regulation worldwide."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/#webpage",
+      "url": "https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/",
+      "name": "Why do CoW Swap orders fail? Causes and fixes",
+      "isPartOf": {
+        "@id": "https://cryptonsu.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/#article",
+      "headline": "Why do CoW Swap orders fail? How to fix each cause",
+      "isAccessibleForFree": true,
+      "description": "Why do cowswap orders fail? Learn how to read the recorded order state, identify common causes and choose the right recovery.",
+      "datePublished": "2026-12-09T12:33:39+00:00",
+      "dateModified": "2026-12-09T12:33:39+00:00",
+      "url": "https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "wordCount": 685,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/why-do-cow-swap-orders-fail-how-to-fix-each-cause-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/why-do-cow-swap-orders-fail-how-to-fix-each-cause-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/why-do-cow-swap-orders-fail-how-to-fix-each-cause-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonsu.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why do CoW Swap orders fail? How to fix each cause",
+          "item": "https://cryptonsu.github.io/why-do-cow-swap-orders-fail-how-to-fix-each-cause/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonsu.github.io/#org",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonsu.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5a3c0ea" href="#main">Skip to main content</a>
+<header class="s3390dc8">
+  <div class="sda037c1 s1ab2972">
+    <a class="s421432f" href="/">Crypto Readout</a>
+    <p class="s6073204">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<div class="sda037c1 seb90d28">
+  <div class="sbf85cf3">
+    <article class="sa3fadb7">
+      <header class="s576a3ca">
+        <h1 class="s9d6eb87">Why do CoW Swap orders fail? How to fix each cause</h1>
+<p class="s9db3eda">Why do cowswap orders fail? Learn how to read the recorded order state, identify common causes and choose the right recovery.</p>        <p class="scf017da s5dc3c51"><span>By Crypto Readout Editorial</span><time datetime="2026-12-09T12:33:39+00:00">Dec 9, 2026 · 12:33 UTC</time><span>4 min read</span><span>#a6de36</span></p>
+      </header>
+      <figure class="s6beed0d"><img width="1200" height="630" fetchpriority="high" class="s47cf977" src="/assets/covers/why-do-cow-swap-orders-fail-how-to-fix-each-cause.jpg" alt="Why do CoW Swap orders fail? How to fix each cause"></figure>
+      <div class="sf3971b2"><p>Read the recorded order status and error first, because each stage of a CoW Swap trade has its own requirements. Then trace the order from placement through auction eligibility to settlement: correct any balance, allowance or authorization problem, reconsider constraints the market cannot meet, and inspect the order again before retrying. A recorded settled status shows that settlement completed; an open, expired or rejected status points to a different next step.</p>
+<p>CoW Swap sends signed orders into batch auctions, where solvers can match trades or propose a settlement. The order’s requirements must pass at placement, remain eligible for an auction, and hold when settlement executes. For the CoW decentralized exchange interface, <a href="https://cowswap.us" rel="noopener">cowswap.us</a> lets you submit a token trade as a signed order and have it considered for solver matching or execution.</p>
+<h2>What should you check first when a cowswap order fails?</h2>
+<p>The recorded status and error distinguish a rejected order from one still open, expired, or settled. Retrieve the order with GET /api/v1/orders/{UID}, using its Order UID, the order’s unique identifier. The CoW Protocol orderbook API reference documents this endpoint.</p>
+<p>A rejected order did not pass placement checks, while an open order may still be eligible for an auction. An expired order has passed its GPv2 validTo time, the timestamp that sets the order’s validity. A settled order completed settlement. These states call for different actions, so do not treat every order that has not produced a trade as a failed execution.</p>
+<p>Insufficient sell-token balance or Vault relayer allowance commonly prevents an order from being eligible. The Vault relayer is the contract authorized to move tokens for settlement; its allowance must cover the intended authorized spend. Correct the shortage reported in the order error. A larger allowance can cover later orders too, but orders sharing a balance remain independent: cancel each unwanted order explicitly.</p>
+<p>Invalid wallet authorization can also stop placement or settlement. The order depends on a valid signature authorizing its terms. A rejected authorization or an error identifying the signature points to that step; repair the wallet authorization the error identifies before submitting another order.</p>
+<h2>How do market conditions and settlement cause orders to fail?</h2>
+<p>Market movement or inadequate liquidity can leave a valid order’s constraints unfillable. An order can pass placement checks and still fail to find a solver settlement within its price and amount conditions. Reconsider the intended trade: adjust its constraints or wait for conditions that can satisfy them, then create a fresh order if needed.</p>
+<p>Liquidity can also change after auction selection. A solver’s proposed settlement may rely on liquidity that disappears before the transaction executes. Settlement then reverts, even though the order passed earlier checks. This is like a booked route becoming unavailable before departure: selection was possible, but the final execution could not use it. The CoW Protocol maintainer debugging guide describes this failure path. Inspect the surviving order and its recorded error before retrying; cancel unwanted replacement orders explicitly, because sharing a token balance does not cancel them.</p>
+<p>CoW Hooks are interactions attached to an order that run as part of its execution. A hook that reverts can therefore make settlement fail. When the error identifies a hook, repair that interaction before placing another order; changing token allowance will not fix a reverting hook.</p>
+<h2>What should you do after an expired or unresolved order?</h2>
+<h3>Can an expired order execute?</h3>
+<p>An expired order cannot execute after its GPv2 validTo time has passed. Further trading requires a fresh order with new validity conditions.</p>
+<h3>Can support investigate an order?</h3>
+<p>Support can investigate an order when you provide its Order UID, network, wallet address, and recorded error. Those details identify the order and the execution context needed to investigate it.</p>
+<ul><li>Copy the Order UID and recorded error into your notes.</li><li>Record the network and wallet address associated with the order.</li><li>Keep those details together when contacting support about an unresolved error.</li></ul>
+<p>The Order UID connects the visible order state to its recorded error, while the network and wallet address establish where and for whom it was submitted. Keeping all four details together gives an investigation a specific order to follow.</p></div>
+    </article>
+    <aside class="sd74efee" aria-labelledby="related-head">
+      <h2 class="s9271736" id="related-head">Related coverage</h2>
+      <ol class="sa9e8bf4">
+        <li><a href="/how-do-you-swap-bitcoin-to-solana-with-chainflip/"><span class="se91a4fb">How do you swap Bitcoin to Solana with Chainflip?</span></a></li>
+        <li><a href="/how-to-bridge-native-eth-from-ethereum-to-base-wallet-funding/"><span class="se91a4fb">How to bridge native ETH from Ethereum to Base: wallet funding</span></a></li>
+        <li><a href="/how-to-revoke-a-permit2-token-approval-in-metamask/"><span class="se91a4fb">How to Revoke a Permit2 Token Approval in MetaMask</span></a></li>
+        <li><a href="/can-i-use-a-cross-chain-aggregator-and-keep-custody/"><span class="se91a4fb">Can I use a cross-chain aggregator and keep custody?</span></a></li>
+      </ol>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="s648a5fc">
+  <div class="sda037c1 s1e3b8b4">
+    <p class="s7e33c5e">Crypto Readout</p>
+    <nav class="sd4fd1ad" aria-label="Site">
+      <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s09e5325">News and analysis for information, not financial advice.</p>
+    <p class="s1d9c3c7">© 2026 Crypto Readout</p>
+  </div>
+</footer>
+</body>
+</html>
