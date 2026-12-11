@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-US" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay bridge Sui support removed: how to bridge now</title>
+<meta name="description" content="Relay bridge no longer offers Sui in its SDK and UI Kit; move ETH from a layer 2 through Ethereum, then use Sui Bridge.">
+<link rel="canonical" href="https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#1a1816">
+<meta name="author" content="Crypto Readout Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Readout">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Relay bridge to Sui: the two-leg route for ETH">
+<meta property="og:description" content="Relay bridge no longer offers Sui in its SDK and UI Kit; move ETH from a layer 2 through Ethereum, then use Sui Bridge.">
+<meta property="og:url" content="https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/">
+<meta property="og:image" content="https://cryptonsu.github.io/assets/covers/relay-bridge-to-sui-the-two-leg-route-for-eth-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Relay bridge to Sui: the two-leg route for ETH"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Relay bridge to Sui: the two-leg route for ETH">
+<meta name="twitter:description" content="Relay bridge no longer offers Sui in its SDK and UI Kit; move ETH from a layer 2 through Ethereum, then use Sui Bridge.">
+<meta property="article:published_time" content="2026-12-11T20:13:07+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sb5d864be92.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Readout" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonsu.github.io/#website",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto Readout reports on Bitcoin, Ethereum and altcoin markets, DeFi protocols, exchanges, stablecoins, network upgrades and crypto regulation worldwide."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/#webpage",
+      "url": "https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/",
+      "name": "Relay bridge Sui support removed: how to bridge now",
+      "isPartOf": {
+        "@id": "https://cryptonsu.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/#article",
+      "headline": "Relay bridge to Sui: the two-leg route for ETH",
+      "isAccessibleForFree": true,
+      "description": "Relay bridge no longer offers Sui in its SDK and UI Kit; move ETH from a layer 2 through Ethereum, then use Sui Bridge.",
+      "datePublished": "2026-12-11T20:13:07+00:00",
+      "dateModified": "2026-12-11T20:13:07+00:00",
+      "url": "https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "wordCount": 738,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/relay-bridge-to-sui-the-two-leg-route-for-eth-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/relay-bridge-to-sui-the-two-leg-route-for-eth-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/relay-bridge-to-sui-the-two-leg-route-for-eth-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonsu.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Relay bridge to Sui: the two-leg route for ETH",
+          "item": "https://cryptonsu.github.io/relay-bridge-to-sui-the-two-leg-route-for-eth/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonsu.github.io/#org",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonsu.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5a3c0ea" href="#main">Skip to main content</a>
+<header class="s3390dc8">
+  <div class="sda037c1 s1ab2972">
+    <a class="s421432f" href="/">Crypto Readout</a>
+    <p class="s6073204">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<div class="sda037c1 seb90d28">
+  <div class="sbf85cf3">
+    <article class="sa3fadb7">
+      <header class="s576a3ca">
+        <h1 class="s9d6eb87">Relay bridge to Sui: the two-leg route for ETH</h1>
+<p class="s9db3eda">Relay bridge no longer offers Sui in its SDK and UI Kit; move ETH from a layer 2 through Ethereum, then use Sui Bridge.</p>        <p class="scf017da s5dc3c51"><span>By Crypto Readout Editorial</span><time datetime="2026-12-11T20:13:07+00:00">Dec 11, 2026 · 20:13 UTC</time><span>4 min read</span><span>#08575a</span></p>
+      </header>
+      <figure class="s6beed0d"><img width="1200" height="630" fetchpriority="high" class="s47cf977" src="/assets/covers/relay-bridge-to-sui-the-two-leg-route-for-eth.jpg" alt="Relay bridge to Sui: the two-leg route for ETH"></figure>
+      <div class="sf3971b2"><p>To move ETH from a layer 2 to Sui now, bridge it to Ethereum with Relay bridge, then deposit it into Sui Bridge.</p>
+<p>Relay’s SDK 6.0.0 and UI Kit 9.0.0 removed Sui support in June 2026, so apps using those versions lose the Sui option as they upgrade. The Relay cross-chain transfer service still handles the first leg from supported layer 2 and EVM networks to Ethereum. The route takes two bridges because Relay’s app components no longer provide the Sui destination; Ethereum becomes the handoff point.</p>
+<h2>How do you move ETH from a layer 2 to Sui?</h2>
+<p>Start with ETH in a self-custody wallet on an EVM layer 2. You need a Sui wallet, ETH for gas on the layer 2 and Ethereum, and a little SUI for transactions after arrival. Follow these steps in order:</p>
+<ol>
+<li>Create or open a Sui wallet, such as Slush, and copy its receiving address. Count the characters before sending: a Sui address is 0x followed by 64 hexadecimal characters; an EVM address is 0x followed by 40. An EVM address cannot receive funds on Sui, so this quick check can catch a costly network mismatch.</li>
+<li>Bridge ETH from the layer 2 to Ethereum using Relay bridge, selecting native ETH as the destination asset. A relayer-based bridge coordinates the transfer across networks, while solvers can fulfill it quickly; this is what makes the first leg different from waiting for a canonical layer 2 withdrawal, which can take about seven days. The Relay bridge route for this leg is available through <a href="https://relaybridge.pro" rel="noopener">eigen layer vs alternatives</a>.</li>
+<li>Once the ETH is on Ethereum, open Sui Bridge and deposit it to the Sui address you checked. The native bridge locks ETH in Ethereum’s bridge vault; after the transfer is approved, the Sui side makes the bridged ETH available to claim. That handoff is not complete just because the Ethereum transaction confirms: wait for the Sui-side transfer to finish. The <a href="https://docs.sui.io/onchain-finance/fungible-tokens/sui-bridging" rel="nofollow noopener">Sui documentation on bridging</a> explains the Ethereum-to-Sui flow.</li>
+<li>Get a little SUI for gas, such as by withdrawing SUI from an exchange directly to your Sui address on the Sui network. Sui transactions pay gas in SUI, so bridged ETH alone is not enough to make another transaction.</li>
+<li>Confirm that both the bridged ETH and SUI appear at your address on Suiscan. Seeing the assets there confirms they arrived on Sui; check that the ETH is the bridged ETH asset before using it.</li>
+</ol>
+<p>The route is ready when the ETH and gas token are both visible at the Sui address. Which starting point describes your funds: ETH in a layer 2 wallet, funds on an exchange, or USDC? The first points to the two bridges above, the second to a direct Sui-network withdrawal, and the third to a Circle CCTP route.</p>
+<h2>Which route fits your starting funds?</h2>
+<p>The right route depends on where the funds sit, which asset you hold, and whether you need native or wrapped tokens on arrival. For ETH already in a layer 2 wallet, Relay bridge to Ethereum followed by Sui Bridge gives you ETH on Sui. For funds still on an exchange, a direct withdrawal to the Sui network avoids the extra bridge legs, where that withdrawal route is available.</p>
+<p>USDC has a different route: Circle CCTP transfers native USDC between supported chains, including Sui where supported. Wormhole Portal can start from many chains, but may deliver wrapped tokens, which are separate assets representing tokens held elsewhere. That distinction matters: when Multichain collapsed in 2023, its wrapped tokens could no longer be redeemed.</p>
+<p>Relay still supports Solana and EVM chains. The change concerns Sui support in Relay’s SDK and UI Kit, not every chain served by the Relay Link bridge.</p>
+<h2>Moving ETH and USDC between Sui and other chains</h2>
+<h3>How do I move funds from Sui back to an EVM layer 2?</h3>
+<p>Send the asset from Sui to Ethereum with a route that supports that token, then bridge it from Ethereum to the EVM layer 2. Sui Bridge supports ETH in both directions; the destination step depends on the asset you need on the layer 2.</p>
+<h3>How do I swap the bridged ETH into SUI on Sui?</h3>
+<p>First make sure the bridged ETH and a little SUI for gas are in your wallet. Then swap the ETH through a Sui-based exchange that supports the asset. The gas SUI lets you submit the swap transaction; the swap converts the rest into SUI.</p></div>
+    </article>
+    <aside class="sd74efee" aria-labelledby="related-head">
+      <h2 class="s9271736" id="related-head">Related coverage</h2>
+      <ol class="sa9e8bf4">
+        <li><a href="/cowswap-vs-uniswap-which-swap-path-limits-mev/"><span class="se91a4fb">cowswap vs Uniswap: which swap path limits MEV?</span></a></li>
+        <li><a href="/goldman-sachs-withdraws-bitcoin-premium-income-etf-registration/"><span class="se91a4fb">Goldman Sachs withdraws Bitcoin Premium Income ETF registration</span></a></li>
+        <li><a href="/avalanche-tax-records-and-transaction-reconciliation/"><span class="se91a4fb">Avalanche tax records and transaction reconciliation</span></a></li>
+        <li><a href="/difference-between-berachain-bridge-and-near-intents-for-solana-swaps/"><span class="se91a4fb">Difference between Berachain bridge and NEAR Intents for Solana swaps</span></a></li>
+      </ol>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="s648a5fc">
+  <div class="sda037c1 s1e3b8b4">
+    <p class="s7e33c5e">Crypto Readout</p>
+    <nav class="sd4fd1ad" aria-label="Site">
+      <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s09e5325">News and analysis for information, not financial advice.</p>
+    <p class="s1d9c3c7">© 2026 Crypto Readout</p>
+  </div>
+</footer>
+</body>
+</html>
