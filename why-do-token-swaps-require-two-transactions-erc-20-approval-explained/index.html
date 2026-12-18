@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-US" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why do token swaps require two transactions? ERC-20 approval</title>
+<meta name="description" content="Token swaps can need a separate ERC-20 approval because the router must receive spending permission before it can execute the trade.">
+<link rel="canonical" href="https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#1a1816">
+<meta name="author" content="Crypto Readout Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Readout">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained">
+<meta property="og:description" content="Token swaps can need a separate ERC-20 approval because the router must receive spending permission before it can execute the trade.">
+<meta property="og:url" content="https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/">
+<meta property="og:image" content="https://cryptonsu.github.io/assets/covers/why-do-token-swaps-require-two-transactions-erc-20-approval-explained-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained">
+<meta name="twitter:description" content="Token swaps can need a separate ERC-20 approval because the router must receive spending permission before it can execute the trade.">
+<meta property="article:published_time" content="2026-12-18T00:17:31+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sb5d864be92.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Readout" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptonsu.github.io/#website",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto Readout reports on Bitcoin, Ethereum and altcoin markets, DeFi protocols, exchanges, stablecoins, network upgrades and crypto regulation worldwide."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/#webpage",
+      "url": "https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/",
+      "name": "Why do token swaps require two transactions? ERC-20 approval",
+      "isPartOf": {
+        "@id": "https://cryptonsu.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/#article",
+      "headline": "Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained",
+      "isAccessibleForFree": true,
+      "description": "Token swaps can need a separate ERC-20 approval because the router must receive spending permission before it can execute the trade.",
+      "datePublished": "2026-12-18T00:17:31+00:00",
+      "dateModified": "2026-12-18T00:17:31+00:00",
+      "url": "https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptonsu.github.io/#org"
+      },
+      "wordCount": 676,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/why-do-token-swaps-require-two-transactions-erc-20-approval-explained-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/why-do-token-swaps-require-two-transactions-erc-20-approval-explained-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptonsu.github.io/assets/covers/why-do-token-swaps-require-two-transactions-erc-20-approval-explained-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptonsu.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained",
+          "item": "https://cryptonsu.github.io/why-do-token-swaps-require-two-transactions-erc-20-approval-explained/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptonsu.github.io/#org",
+      "name": "Crypto Readout",
+      "url": "https://cryptonsu.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptonsu.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptonsu.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5a3c0ea" href="#main">Skip to main content</a>
+<header class="s3390dc8">
+  <div class="sda037c1 s1ab2972">
+    <a class="s421432f" href="/">Crypto Readout</a>
+    <p class="s6073204">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<div class="sda037c1 seb90d28">
+  <div class="sbf85cf3">
+    <article class="sa3fadb7">
+      <header class="s576a3ca">
+        <h1 class="s9d6eb87">Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained</h1>
+<p class="s9db3eda">Token swaps can need a separate ERC-20 approval because the router must receive spending permission before it can execute the trade.</p>        <p class="scf017da s5dc3c51"><span>By Crypto Readout Editorial</span><time datetime="2026-12-18T00:17:31+00:00">Dec 18, 2026 · 00:17 UTC</time><span>4 min read</span><span>#40d952</span></p>
+      </header>
+      <figure class="s6beed0d"><img width="1200" height="630" fetchpriority="high" class="s47cf977" src="/assets/covers/why-do-token-swaps-require-two-transactions-erc-20-approval-explained.jpg" alt="Why Do Token Swaps Require Two Transactions? ERC-20 Approval Explained"></figure>
+      <div class="sf3971b2"><p>After a first swap attempt prompts for approval, the reason is usually that the router needs permission to spend your ERC-20 tokens before it can execute the trade. Approval sets that permission; the swap is a separate transaction.</p>
+<p>In a ghost swap route, a common mistake is treating the approval prompt as the trade itself. Read the spender and token amount before confirming; then the swap prompt executes the exchange. The <a href="https://ghostswap.dev/" rel="noopener">ghost swap</a> route takes you through the exchange step after the required token authorization is in place.</p>
+<h2>What happens between ERC-20 approval and a token swap?</h2>
+<p>An ERC-20 approval gives a named spender permission to move a specified amount of a token from your wallet. The spender is usually the exchange router that carries out the trade.</p>
+<ul>
+<li><strong>approve:</strong> Your wallet asks the token contract to authorize a spender and amount.</li>
+<li><strong>allowance:</strong> The token contract records how much that spender may use.</li>
+<li><strong>transferFrom:</strong> The authorized router pulls tokens from your wallet for the exchange.</li>
+<li><strong>Exchange:</strong> The route trades those tokens and sends the destination tokens to you.</li>
+</ul>
+<p>Think of approval as setting a spending limit on an account. The router checks that limit, pulls the needed tokens with transferFrom, and completes the trade. The resulting transaction delivers the destination tokens and may leave some allowance unused.</p>
+<p>Allowance belongs to a specific owner, token, spender, and chain. An approval on Arbitrum for one router and token does not authorize a different router, token, or chain.</p>
+<p>For example, suppose you approve 100 units of a standard token on Arbitrum. A successful swap spends 60 units, leaving 40 units of allowance for that same spender and token on that chain. The 40 units remain available until spent or changed by another approval.</p>
+<p>Approval and execution are separate operations, so each on-chain transaction incurs its own network charge. If the swap fails after approval confirms, the approval and its gas charge remain; the failed swap also has its own transaction outcome and charge.</p>
+<h2>Should you approve a set amount or unlimited tokens?</h2>
+<p>A finite approval limits how much the spender can pull under that authorization. Approving only the amount needed for a trade reduces the tokens exposed if the spender is compromised, though a later trade may require another approval.</p>
+<p>An unlimited approval can reduce repeated approval prompts in applicable ghost swap routes. It also gives the spender permission over more of that token, so compromise could expose more funds. The trade-off is convenience against the size of the authorization: choose a finite amount when limiting exposure matters more, and consider unlimited approval only when reducing repeat approvals matters more.</p>
+<p>ERC-2612 permit supports signed token authorization. A route that supports permit execution can include the signed authorization with the swap flow, reducing separate transaction prompts while retaining the spending authority specified by the permit. Permit support depends on the token and route; it does not make the authorization broader or narrower by itself.</p>
+<p>Before confirming, check the token, spender, chain, and amount shown in the wallet. An existing allowance or supported permit execution can remove a separate approval transaction prompt. The next move is to authorize only the intended spender for an amount you accept; then the route can execute the swap within that allowance.</p>
+<h2>Token approval questions</h2>
+<h3>How do I revoke an unused token approval?</h3>
+<p>Use a wallet or token approval management tool to set the allowance to zero or reduce it. Revoking the allowance requires an on-chain transaction and network charge.</p>
+<h3>What happens to approvals when a router is upgraded?</h3>
+<p>An approval remains attached to the spender address that received it. A replacement router at a different address needs its own approval; an upgrade that keeps the same spender address does not change the allowance by itself.</p>
+<h3>Does disconnecting revoke token approvals?</h3>
+<p>No. Disconnecting a wallet from a site does not revoke on-chain allowances. Disconnecting removes the site's wallet connection, while the token contract keeps the allowance until it is changed.</p>
+<h3>Do ERC-20 approvals expire?</h3>
+<p>Basic ERC-20 allowances have no time-expiry field. They remain until spent or changed.</p></div>
+    </article>
+    <aside class="sd74efee" aria-labelledby="related-head">
+      <h2 class="s9271736" id="related-head">Related coverage</h2>
+      <ol class="sa9e8bf4">
+        <li><a href="/what-a-reverted-transaction-means-when-a-token-swap-fails/"><span class="se91a4fb">What a reverted transaction means when a token swap fails</span></a></li>
+        <li><a href="/bitcoin-falls-below-50-000-as-encryption-warnings-unsettle-crypto-mark/"><span class="se91a4fb">Bitcoin falls below $50,000 as encryption warnings unsettle crypto markets</span></a></li>
+        <li><a href="/conflux-mandates-v3-2-0-hard-fork-after-block-disruption/"><span class="se91a4fb">Conflux mandates v3.2.0 hard fork after block disruption</span></a></li>
+        <li><a href="/velocity-users-get-until-dec-31-to-exit-as-drift-closes-exchange/"><span class="se91a4fb">Velocity users get until Dec. 31 to exit as Drift closes exchange</span></a></li>
+      </ol>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="s648a5fc">
+  <div class="sda037c1 s1e3b8b4">
+    <p class="s7e33c5e">Crypto Readout</p>
+    <nav class="sd4fd1ad" aria-label="Site">
+      <ul>
+<li><a href="/">Front page</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s09e5325">News and analysis for information, not financial advice.</p>
+    <p class="s1d9c3c7">© 2026 Crypto Readout</p>
+  </div>
+</footer>
+</body>
+</html>
